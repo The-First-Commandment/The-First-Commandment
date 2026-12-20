@@ -5,3 +5,4 @@ c+h always heavily encouraged on ponytown even if not said in name !! i loveeee 
 please check my analog horror out to support a small creator it'll be quick <3 (you dont have to if you dont want to ♡)
 
  <a href="https://www.youtube.com/channel/UCqWEJo-JWwMnjGINF75Ayfg">my analog horror channel on youtube🕊️</a>
+privated my first video currently remaking
